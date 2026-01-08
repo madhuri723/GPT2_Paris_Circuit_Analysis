@@ -11,6 +11,8 @@ The Polysemantic Relay: We identified attention heads (L9H0, L6H7) that act as "
 Causal Proof: Using an SAE at the Layer 7 pre-hook, we isolated Feature 15319 (Significant Places). By steering this feature into a neutral prompt about a fox, we forced the model to hallucinate a geographical location ("Maharf Island farm"), proving this feature is a causal switch for the model’s behavior.
 
 Tracing a fact from a "gut instinct" in L0 to a "conceptual label" in L7 and a "delivery relay" in L9 shows just how structured these internal circuits actually are.
+
+
 <img width="685" height="297" alt="Screenshot 2026-01-07 172034" src="https://github.com/user-attachments/assets/c33d0014-cec0-4979-a665-947ec3d94370" />
 <img width="1863" height="706" alt="Screenshot 2026-01-08 120556" src="https://github.com/user-attachments/assets/514832be-f189-46e8-9465-e463cc6a8d1b" />
 <img width="1863" height="706" alt="Screenshot 2026-01-08 120556" src="https://github.com/user-attachments/assets/829ed83f-6f76-4b27-b975-591e629abc73" />
