@@ -15,5 +15,5 @@ Tracing a fact from a "gut instinct" in L0 to a "conceptual label" in L7 and a "
 
 <img width="685" height="297" alt="Screenshot 2026-01-07 172034" src="https://github.com/user-attachments/assets/c33d0014-cec0-4979-a665-947ec3d94370" />
 <img width="1863" height="706" alt="Screenshot 2026-01-08 120556" src="https://github.com/user-attachments/assets/514832be-f189-46e8-9465-e463cc6a8d1b" />
-<img width="1863" height="706" alt="Screenshot 2026-01-08 120556" src="https://github.com/user-attachments/assets/829ed83f-6f76-4b27-b975-591e629abc73" />
+
 
